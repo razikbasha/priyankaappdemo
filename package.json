@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "build": "nest build",
+    "seed": "ts-node -r tsconfig-paths/register src/scripts/seed.ts",
+    "test:postman": "npx newman run ./postman_collection_ci.json -e ./postman_env_ci.json --reporters cli,junit,html --reporter-junit-export test-results/newman-results.xml --reporter-html-export test-results/newman-report.html --delay-request 50"
+  }
+}
